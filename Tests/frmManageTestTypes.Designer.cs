@@ -1,0 +1,173 @@
+﻿namespace DVDLProject
+{
+    partial class frmManageTestTypes
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmManageTestTypes));
+            this.label1 = new System.Windows.Forms.Label();
+            this.lblTestTypesRecord = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.dgvTestTypesData = new System.Windows.Forms.DataGridView();
+            this.MsEdtiTestTypes = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.MiEditApp = new System.Windows.Forms.ToolStripMenuItem();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.btnClose = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTestTypesData)).BeginInit();
+            this.MsEdtiTestTypes.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.Red;
+            this.label1.Location = new System.Drawing.Point(215, 190);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(367, 42);
+            this.label1.TabIndex = 32;
+            this.label1.Text = "Manage Test Types";
+            // 
+            // lblTestTypesRecord
+            // 
+            this.lblTestTypesRecord.AutoSize = true;
+            this.lblTestTypesRecord.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTestTypesRecord.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.lblTestTypesRecord.Location = new System.Drawing.Point(143, 484);
+            this.lblTestTypesRecord.Name = "lblTestTypesRecord";
+            this.lblTestTypesRecord.Size = new System.Drawing.Size(22, 24);
+            this.lblTestTypesRecord.TabIndex = 29;
+            this.lblTestTypesRecord.Text = "//";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.Black;
+            this.label3.Location = new System.Drawing.Point(16, 484);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(123, 24);
+            this.label3.TabIndex = 28;
+            this.label3.Text = "# Records : ";
+            // 
+            // dgvTestTypesData
+            // 
+            this.dgvTestTypesData.AllowUserToAddRows = false;
+            this.dgvTestTypesData.AllowUserToDeleteRows = false;
+            this.dgvTestTypesData.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.dgvTestTypesData.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvTestTypesData.ContextMenuStrip = this.MsEdtiTestTypes;
+            this.dgvTestTypesData.Location = new System.Drawing.Point(18, 245);
+            this.dgvTestTypesData.Name = "dgvTestTypesData";
+            this.dgvTestTypesData.ReadOnly = true;
+            this.dgvTestTypesData.Size = new System.Drawing.Size(760, 223);
+            this.dgvTestTypesData.TabIndex = 27;
+            // 
+            // MsEdtiTestTypes
+            // 
+            this.MsEdtiTestTypes.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.MiEditApp});
+            this.MsEdtiTestTypes.Name = "contextMenuStrip1";
+            this.MsEdtiTestTypes.Size = new System.Drawing.Size(212, 42);
+            // 
+            // MiEditApp
+            // 
+            this.MiEditApp.Font = new System.Drawing.Font("Segoe UI Semibold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.MiEditApp.Image = ((System.Drawing.Image)(resources.GetObject("MiEditApp.Image")));
+            this.MiEditApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.MiEditApp.Name = "MiEditApp";
+            this.MiEditApp.Size = new System.Drawing.Size(211, 38);
+            this.MiEditApp.Text = "Edit Test Type";
+            this.MiEditApp.Click += new System.EventHandler(this.MiEditApp_Click);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(259, 12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(279, 160);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 31;
+            this.pictureBox1.TabStop = false;
+            // 
+            // btnClose
+            // 
+            this.btnClose.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.btnClose.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClose.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            this.btnClose.FlatAppearance.MouseOverBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClose.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClose.Image = ((System.Drawing.Image)(resources.GetObject("btnClose.Image")));
+            this.btnClose.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnClose.Location = new System.Drawing.Point(622, 474);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(156, 43);
+            this.btnClose.TabIndex = 30;
+            this.btnClose.Text = "Close";
+            this.btnClose.UseVisualStyleBackColor = true;
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // frmManageTestTypes
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(796, 528);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.btnClose);
+            this.Controls.Add(this.lblTestTypesRecord);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.dgvTestTypesData);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.SizableToolWindow;
+            this.MaximizeBox = false;
+            this.Name = "frmManageTestTypes";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.Text = "List Test Types";
+            this.Load += new System.EventHandler(this.frmManageTestTypes_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTestTypesData)).EndInit();
+            this.MsEdtiTestTypes.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Button btnClose;
+        private System.Windows.Forms.Label lblTestTypesRecord;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.DataGridView dgvTestTypesData;
+        private System.Windows.Forms.ContextMenuStrip MsEdtiTestTypes;
+        private System.Windows.Forms.ToolStripMenuItem MiEditApp;
+    }
+}
