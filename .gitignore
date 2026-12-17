@@ -1,4 +1,21 @@
-bin/
-obj/
+
+# Visual Studio
 .vs/
 *.user
+*.suo
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio cache
+*.cache
+*.log
+
+# User-specific files
+*.sln.docstates
+
+# Sensitive configuration
+.env
